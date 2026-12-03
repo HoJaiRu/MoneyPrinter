@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "meta": {
-  "generated_at": "2026-12-02T18:36:07Z",
+  "generated_at": "2026-12-03T19:58:26Z",
   "is_sample_data": false,
   "mode": "paper",
   "currency": "USD",
@@ -40,7 +40,7 @@
   "realized_pnl": 0.0,
   "unrealized_pnl": 0.0,
   "return_pct": 0.0,
-  "benchmark_return_pct": -1.91,
+  "benchmark_return_pct": -2.15,
   "trades_closed": 0,
   "wins": 0,
   "losses": 0,
@@ -201,6 +201,11 @@
    "date": "2026-12-02",
    "portfolio": 50.0,
    "benchmark": 49.05
+  },
+  {
+   "date": "2026-12-03",
+   "portfolio": 50.0,
+   "benchmark": 48.92
   }
  ],
  "positions": [],
@@ -276,6 +281,16 @@
  "pending": [],
  "logs": [
   {
+   "ts": "2026-12-03T19:58:22Z",
+   "level": "info",
+   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
+  },
+  {
+   "ts": "2026-12-03T19:58:22Z",
+   "level": "info",
+   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
+  },
+  {
    "ts": "2026-12-02T18:36:03Z",
    "level": "info",
    "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
@@ -662,16 +677,6 @@
   },
   {
    "ts": "2026-11-19T09:23:35Z",
-   "level": "info",
-   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
-  },
-  {
-   "ts": "2026-11-19T01:28:16Z",
-   "level": "info",
-   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
-  },
-  {
-   "ts": "2026-11-19T01:28:16Z",
    "level": "info",
    "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
   }
