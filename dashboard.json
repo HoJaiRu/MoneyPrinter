@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "meta": {
-  "generated_at": "2026-12-10T21:02:36Z",
+  "generated_at": "2026-12-11T10:52:56Z",
   "is_sample_data": false,
   "mode": "paper",
   "currency": "USD",
@@ -241,6 +241,11 @@
    "date": "2026-12-10",
    "portfolio": 50.0,
    "benchmark": 46.63
+  },
+  {
+   "date": "2026-12-11",
+   "portfolio": 50.0,
+   "benchmark": 46.63
   }
  ],
  "positions": [],
@@ -316,6 +321,16 @@
  "pending": [],
  "logs": [
   {
+   "ts": "2026-12-11T10:52:53Z",
+   "level": "info",
+   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
+  },
+  {
+   "ts": "2026-12-11T10:52:53Z",
+   "level": "info",
+   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
+  },
+  {
    "ts": "2026-12-10T21:02:31Z",
    "level": "info",
    "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
@@ -702,16 +717,6 @@
   },
   {
    "ts": "2026-11-25T00:36:48Z",
-   "level": "info",
-   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
-  },
-  {
-   "ts": "2026-11-24T16:00:24Z",
-   "level": "info",
-   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
-  },
-  {
-   "ts": "2026-11-24T16:00:24Z",
    "level": "info",
    "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
   }
