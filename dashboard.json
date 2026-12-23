@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "meta": {
-  "generated_at": "2026-12-22T20:42:00Z",
+  "generated_at": "2026-12-23T00:48:39Z",
   "is_sample_data": false,
   "mode": "paper",
   "currency": "USD",
@@ -29,23 +29,23 @@
  },
  "account": {
   "initial_capital": 50.0,
-  "balance": 50.35,
-  "cash": 34.98,
-  "invested": 15.37,
+  "balance": 50.32,
+  "cash": 50.32,
+  "invested": 0.0,
   "peak_equity": 50.35,
-  "drawdown_from_peak_pct": 0.0
+  "drawdown_from_peak_pct": -0.07
  },
  "stats": {
-  "total_pnl": 0.3537,
-  "realized_pnl": 0.0,
-  "unrealized_pnl": 0.3537,
-  "return_pct": 0.71,
-  "benchmark_return_pct": -3.47,
-  "trades_closed": 0,
-  "wins": 0,
+  "total_pnl": 0.3178,
+  "realized_pnl": 0.3178,
+  "unrealized_pnl": 0.0,
+  "return_pct": 0.64,
+  "benchmark_return_pct": -3.39,
+  "trades_closed": 1,
+  "wins": 1,
   "losses": 0,
-  "win_rate_pct": 0.0,
-  "fees_paid": 0.015
+  "win_rate_pct": 100.0,
+  "fees_paid": 0.0303
  },
  "risk_limits": {
   "max_per_asset_pct": 30,
@@ -301,23 +301,33 @@
    "date": "2026-12-22",
    "portfolio": 50.35,
    "benchmark": 48.26
+  },
+  {
+   "date": "2026-12-23",
+   "portfolio": 50.32,
+   "benchmark": 48.3
   }
  ],
- "positions": [
+ "positions": [],
+ "trades": [
   {
+   "id": 1,
    "symbol": "SOLUSDT",
    "market": "cripto",
-   "qty": 0.25769171,
-   "entry_price": 58.2091,
-   "current_price": 59.64,
-   "stop_loss": 49.4777,
+   "side": "long",
    "opened_at": "2026-12-22T00:30:10Z",
+   "closed_at": "2026-12-23T00:48:34Z",
+   "qty": 0.257692,
+   "entry_price": 58.20909,
+   "exit_price": 59.560205,
+   "stop_loss": 49.477726,
+   "fees": 0.030348,
+   "pnl": 0.317823,
+   "pnl_pct": 2.116703,
    "entry_reason": "RSI(14) sale de sobreventa (< 30) con precio sobre SMA 200 · Sin estudio reciente de Claude. Noticias 24 h: 2 titulares, 0 negativos, 0 positivos",
-   "value": 15.37,
-   "unrealized_pnl": 0.3537
+   "exit_reason": "RSI(14) > 60 (rebote completado, RSI = 63,3)"
   }
  ],
- "trades": [],
  "learning": {
   "min_trades": 20,
   "min_weeks": 4,
@@ -388,6 +398,21 @@
  },
  "pending": [],
  "logs": [
+  {
+   "ts": "2026-12-23T00:48:34Z",
+   "level": "info",
+   "message": "Ciclo completado: 8 activos analizados, 0 compras, 1 ventas. Cartera 50,32 $, 0 posiciones abiertas."
+  },
+  {
+   "ts": "2026-12-23T00:48:34Z",
+   "level": "info",
+   "message": "VENTA SOLUSDT a 59,56 $: RSI(14) > 60 (rebote completado, RSI = 63,3). Resultado 0,32 $ (2,12 %)."
+  },
+  {
+   "ts": "2026-12-23T00:48:34Z",
+   "level": "info",
+   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
+  },
   {
    "ts": "2026-12-22T20:41:55Z",
    "level": "info",
@@ -772,21 +797,6 @@
    "ts": "2026-12-10T21:02:31Z",
    "level": "info",
    "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
-  },
-  {
-   "ts": "2026-12-10T21:02:31Z",
-   "level": "info",
-   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
-  },
-  {
-   "ts": "2026-12-10T05:18:48Z",
-   "level": "info",
-   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,00 $, 0 posiciones abiertas."
-  },
-  {
-   "ts": "2026-12-10T05:18:48Z",
-   "level": "info",
-   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
   }
  ]
 }
