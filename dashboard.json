@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "meta": {
-  "generated_at": "2027-01-01T22:53:08Z",
+  "generated_at": "2027-01-02T03:06:10Z",
   "is_sample_data": false,
   "mode": "paper",
   "currency": "USD",
@@ -351,6 +351,11 @@
    "date": "2027-01-01",
    "portfolio": 50.32,
    "benchmark": 47.93
+  },
+  {
+   "date": "2027-01-02",
+   "portfolio": 50.32,
+   "benchmark": 47.93
   }
  ],
  "positions": [],
@@ -444,6 +449,16 @@
  "pending": [],
  "logs": [
   {
+   "ts": "2027-01-02T03:06:06Z",
+   "level": "info",
+   "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,32 $, 0 posiciones abiertas."
+  },
+  {
+   "ts": "2027-01-02T03:06:06Z",
+   "level": "info",
+   "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
+  },
+  {
    "ts": "2027-01-01T22:53:04Z",
    "level": "info",
    "message": "Ciclo completado: 8 activos analizados, 0 compras, 0 ventas. Cartera 50,32 $, 0 posiciones abiertas."
@@ -832,16 +847,6 @@
    "ts": "2026-12-23T06:39:20Z",
    "level": "info",
    "message": "Precios actualizados (Yahoo Finance: 5 activos, Binance: 3 activos)."
-  },
-  {
-   "ts": "2026-12-23T00:48:34Z",
-   "level": "info",
-   "message": "Ciclo completado: 8 activos analizados, 0 compras, 1 ventas. Cartera 50,32 $, 0 posiciones abiertas."
-  },
-  {
-   "ts": "2026-12-23T00:48:34Z",
-   "level": "info",
-   "message": "VENTA SOLUSDT a 59,56 $: RSI(14) > 60 (rebote completado, RSI = 63,3). Resultado 0,32 $ (2,12 %)."
   }
  ]
 }
